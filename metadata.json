@@ -1,0 +1,187 @@
+{
+  "name": "Word Blur",
+  "slug": "word-blur",
+  "version": 1,
+  "description": "Heading that comes in word-by-word \u2014 each word lifts out of a deep blur and slides into focus on a small stagger.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "blur",
+    "stagger",
+    "intro",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1780617600000,
+  "poster": "/images/heroes/word-blur.png",
+  "install": {
+    "package": "@crazygl/hero-word-blur"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": false,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "none"
+    ],
+    "interactivity": "none"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "textarea",
+            "default": "We design with intent and ship with confidence."
+          },
+          {
+            "id": "subheading",
+            "label": "Subheading",
+            "type": "textarea",
+            "default": ""
+          }
+        ]
+      },
+      {
+        "label": "Reveal",
+        "fields": [
+          {
+            "id": "wordDuration",
+            "label": "Per-word duration (ms)",
+            "type": "slider",
+            "default": 700,
+            "min": 120,
+            "max": 2000,
+            "step": 20,
+            "unit": "ms"
+          },
+          {
+            "id": "staggerMs",
+            "label": "Stagger (ms)",
+            "type": "slider",
+            "default": 90,
+            "min": 0,
+            "max": 400,
+            "step": 5,
+            "unit": "ms"
+          },
+          {
+            "id": "blurAmount",
+            "label": "Blur start",
+            "type": "slider",
+            "default": 18,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "yOffset",
+            "label": "Lift offset",
+            "type": "slider",
+            "default": 24,
+            "min": 0,
+            "max": 80,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "loopDelay",
+            "label": "Loop after (s, 0 = no loop)",
+            "type": "slider",
+            "default": 0,
+            "min": 0,
+            "max": 20,
+            "step": 0.5,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "subColor",
+            "label": "Subheading colour",
+            "type": "color",
+            "default": "#9aa1ad"
+          },
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 88,
+            "min": 18,
+            "max": 200,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 700,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          },
+          {
+            "id": "lineHeight",
+            "label": "Line height",
+            "type": "slider",
+            "default": 1.1,
+            "min": 0.85,
+            "max": 1.6,
+            "step": 0.05
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}

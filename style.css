@@ -1,0 +1,4 @@
+crazygl-hero[data-crazygl="word-blur"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 48px 64px; gap: 18px; }
+crazygl-hero[data-crazygl="word-blur"] .crazygl-wbl-wrap { max-width: 1080px; text-align: center; letter-spacing: -0.02em; }
+crazygl-hero[data-crazygl="word-blur"] .crazygl-wbl-w { display: inline-block; will-change: opacity, filter, transform; opacity: 0; filter: blur(18px); transform: translateY(24px); }
+crazygl-hero[data-crazygl="word-blur"] .crazygl-wbl-sub { max-width: 560px; text-align: center; font-size: 18px; opacity: 0; will-change: opacity; }
